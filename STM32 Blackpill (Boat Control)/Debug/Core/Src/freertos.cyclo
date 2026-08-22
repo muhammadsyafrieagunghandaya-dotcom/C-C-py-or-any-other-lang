@@ -1,0 +1,8 @@
+../Core/Src/freertos.c:118:6:MX_FREERTOS_Init	1
+../Core/Src/freertos.c:166:6:StartToArduino	4
+../Core/Src/freertos.c:194:6:StartLoraComm	7
+../Core/Src/freertos.c:272:6:StartVoltageScaling	3
+../Core/Src/freertos.c:304:6:StartUSBComm	5
+../Core/Src/freertos.c:370:6:StartWaterShooter	3
+../Core/Src/freertos.c:403:6:StartServoControl	2
+../Core/Src/freertos.c:429:6:StartStepperControl	3

@@ -1,0 +1,7 @@
+../Core/Src/main.c:56:10:map_servo	3
+../Core/Src/main.c:69:5:main	1
+../Core/Src/main.c:123:6:SystemClock_Config	3
+../Core/Src/main.c:165:6:HAL_GPIO_EXTI_Callback	2
+../Core/Src/main.c:175:6:HAL_TIM_PWM_PulseFinishedCallback	3
+../Core/Src/main.c:200:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:216:6:Error_Handler	1
